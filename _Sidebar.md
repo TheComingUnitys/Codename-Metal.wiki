@@ -8,6 +8,7 @@
 - [[Troubleshooting and diagnostics]]
 - [[Dependencies and versions]]
 - [[Release history]]
+- [[Metal 4 migration]]
 
 ---
 
